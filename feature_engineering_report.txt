@@ -1,0 +1,11 @@
+DAY 11 - FEATURE EXTRACTION ENGINEERING
+Synthetic data only; no real patient information.
+Records: 1000
+Baseline R-squared: 0.6952
+Engineered R-squared: 0.9177
+R-squared change: +0.2226
+Baseline MAE: 4.135 minutes
+Engineered MAE: 2.024 minutes
+Engineered features: queue_per_doctor, consultation_to_queue_ratio, year, month, day, weekday, weekend flag, booking lead category.
+Runtime: 0.129 seconds
+Interpretation: R-squared is evaluated on a held-out test set. Feature engineering does not guarantee improvement; compare metrics rather than assuming a higher score.
